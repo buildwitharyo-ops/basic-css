@@ -1,0 +1,150 @@
+/* =========================
+   1. BASIC RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   2. BODY TYPOGRAPHY
+========================= */
+
+body {
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* =========================
+   3. HEADER & NAVIGATION
+========================= */
+
+header {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Descendant selector */
+.nav-list li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+/* Child selector */
+.nav-list > li > a {
+  text-decoration: none;
+  color: #083ff4;
+  font-weight: 600;
+}
+
+.nav-list > li > a:hover {
+  color: #000000;
+}
+
+/* =========================
+   4. CARD DESIGN (BOX MODEL)
+========================= */
+
+.card {
+  background-color: white;
+  padding: 20px;            /* padding */
+  margin-bottom: 20px;      /* margin */
+  border-radius: 20px;      /* border-radius */
+  border: 2px solid #e5e7eb; /* border */
+  overflow: hidden;         /* overflow */
+}
+
+/* =========================
+   5. PROFILE IMAGE
+========================= */
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;       /* lingkaran */
+  border: 3px solid #3b82f6;
+  margin: 15px 0;
+  display: block;
+}
+
+/* =========================
+   6. TYPOGRAPHY DETAIL
+========================= */
+
+h2 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+strong {
+  color: #dc2626;
+}
+
+/* =========================
+   7. BUTTON STYLE
+========================= */
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+}
+
+/* =========================
+   8. POSITION EXAMPLE
+========================= */
+
+footer {
+  position: relative;
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+/* =========================
+   9. ID SELECTOR EXAMPLE
+========================= */
+
+#tentang {
+  border-left: 6px solid #3b82f6;
+}
+
+#hobi {
+  border-left: 6px solid #10b981;
+}
+
+#aktivitas {
+  border-left: 6px solid #f59e0b;
+}
+
+#pekerjaan {
+  border-left: 6px solid #ef4444;
+}
+
+#portofolio {
+  border-left: 6px solid #8b5cf6;
+}
